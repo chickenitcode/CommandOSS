@@ -1,0 +1,11 @@
+{
+  "age": "30",
+  "age_minus_18": "12",
+  "kyc": "1",
+  "whitelist": "1",
+  "expiry": "2100000000",
+  "expiry_delta": "200000000",
+  "secret": "777777",
+  "current_time": "1900000000",
+  "nullifier": "5444452"
+}

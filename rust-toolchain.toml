@@ -1,0 +1,6 @@
+[toolchain]
+# ark-circom → wasmer 4.x expects the legacy `__rust_probestack` symbol exposed to the
+# linker; Rust 1.89+ changed this and release links fail with undefined __rust_probestack.
+# Pin until ark-circom / wasmer track a fixed stack-probe story (wasmer ≥6 with PR #5690).
+channel = "1.88.0"
+profile = "minimal"

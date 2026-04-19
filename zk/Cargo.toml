@@ -1,0 +1,27 @@
+[package]
+name = "zk_identity_materials"
+version = "0.1.0"
+edition = "2021"
+description = "Default-path wrapper: identity.circom → hex for Sui groth16 (vk, proof, public inputs)"
+
+[[bin]]
+name = "zk_identity_materials"
+path = "src/main.rs"
+
+[[bin]]
+name = "proofer"
+path = "proofer.rs"
+
+[dependencies]
+ark-bn254 = "0.5"
+ark-circom = "0.5"
+ark-groth16 = "0.5"
+ark-serialize = "0.5"
+ark-snark = "0.5"
+color-eyre = "0.6"
+hex = "0.4"
+rand = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sui_circom_bridge = { path = "../sui_circom_bridge" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

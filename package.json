@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "dev": "cd zk-frontend && npm run dev",
+    "build": "cd zk-frontend && npm run build",
+    "start": "cd zk-frontend && npm run start"
+  },
+  "dependencies": {
+    "@mysten/sui.js": "^0.54.1",
+    "circomlib": "^2.0.5"
+  }
+}

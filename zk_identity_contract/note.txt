@@ -1,0 +1,207 @@
+PackageID: 0x12408d1bcffaafe29ced6058d6ea233cc79ec2d03eb6531189dba78c803c8e3d 
+Version: 1
+Digest: CCan7VQQMjEMDbo4X5XRzPWUe94UxXmHmfa2oUpgoxEW 
+
+
+
+IssuerRegistry
+
+ObjectType: ...::registry::IssuerRegistry
+
+ObjectID: 0x7e6ae9cd2a3b714257dc4a8d3860875a223dcf60c50306a307d30b8c78302c8a
+
+VerifierRegistry
+
+ObjectType: ...::verifier::VerifierRegistry
+
+ObjectID: 0x42042385f9ce9250a1293d281dc914f120652071b8aeeca79ad16eea1475a213
+
+PolicyRegistry
+
+ObjectType: ...::policy::PolicyRegistry
+
+ObjectID: 0x242267ae70d7d51d342064c779ddb9ca13e19da0999f43ad674c6fa93ab210a0
+
+NullifierBook
+
+ObjectType: ...::pass::NullifierBook
+
+ObjectID: 0x60d8a289cc04bda870a4a53bd3d8eae93aa6011278f237dfc360e63011c45dcb
+
+AdminCap
+
+ObjectType: ...::registry::AdminCap
+
+ObjectID: 0xdef704a607b485899635b2e42d97469650ff5929facf24fa6da9e24228acafea
+
+
+
+Verifying key: 94d781ec65145ed90beca1859d5f38ec4d1e30d4123424bb7b0c6fc618257b1551af0374b50e5da874ed3abbc80822e4378fdef9e72c423a66095361dacad8243d1a043fc217ea306d7c3dcab877be5f03502c824833fc4301ef8b712711c49ebd491d7424efffd121baf85244404bded1fe26bdf6ef5962a3361cef3ed1661d897d6654c60dca3d648ce82fa91dc737f35aa798fb52118bb20fd9ee1f84a7aabef505258940dc3bc9de41472e20634f311e5b6f7a17d82f2f2fcec06553f71e5cd295f9155e0f93cb7ed6f212d0ccddb01ebe7dd924c97a3f1fc9d03a9eb915030000000000000044a4ba6250199de9aee0f455c76c5eb02ef6d3c265600a4c39aa6dd963f80996b199ca0192d2bd72bf420a298edb4a14e0d6080dbb3cdfa01529d378e775fb9b5aa1e918c1ed56a812f9e2318aff7c6e589910f4dd2116ae8428cbc47882429d
+
+
+Proof: 29f239eb81f4e4e2c5d78971eba9735a7a3f619aa66e5a0dbc61b6eba19a22849fb2950ce6348913875bd02affd9bbf13ec8e530ed65f142c9c4b2b1078818285e8700cf3bc627f1a6a740bf01313b72ffc1d5b7cb729f70b1fcc5805ade308bb5f4d2e84ffd6c749b099cc408d802706b6ec32c68c6dc1a280de74537a94625
+
+Public inputs: 00b33f71000000000000000000000000000000000000000000000000000000006413530000000000000000000000000000000000000000000000000000000000
+
+
+Verifying key: 94d781ec65145ed90beca1859d5f38ec4d1e30d4123424bb7b0c6fc618257b1551af0374b50e5da874ed3abbc80822e4378fdef9e72c423a66095361dacad8243d1a043fc217ea306d7c3dcab877be5f03502c824833fc4301ef8b712711c49ebd491d7424efffd121baf85244404bded1fe26bdf6ef5962a3361cef3ed1661d897d6654c60dca3d648ce82fa91dc737f35aa798fb52118bb20fd9ee1f84a7aabef505258940dc3bc9de41472e20634f311e5b6f7a17d82f2f2fcec06553f71e5cd295f9155e0f93cb7ed6f212d0ccddb01ebe7dd924c97a3f1fc9d03a9eb915030000000000000044a4ba6250199de9aee0f455c76c5eb02ef6d3c265600a4c39aa6dd963f80996b199ca0192d2bd72bf420a298edb4a14e0d6080dbb3cdfa01529d378e775fb9b5aa1e918c1ed56a812f9e2318aff7c6e589910f4dd2116ae8428cbc47882429d
+
+Proof: 5b5062f09c9cc3ca01b83412d92f22a4d3d23a184ebb4da81d2fb7f86d4c8b984a7a7ff061d998676323cc28685cdfe7d68c142bdb804418ff53b363c9c23c171de6995e17b8f6e8bf017d3eef45f7828528cb30870a6cfa06a8e5147e2f9c8552bff75b3bced8bafce0d30a2ecca4c7d9ed0138e8a68cb6d193ad27b547931c
+
+Public inputs: 00b33f7100000000000000000000000000000000000000000000000000000000cd2f0d0000000000000000000000000000000000000000000000000000000000
+
+
+Convert verifying key → vector<u8>
+vector[148,215,129,236,101,20,94,217,11,236,161,133,157,95,56,236,77,30,48,212,18,52,36,187,123,12,111,198,24,37,123,21,81,175,3,116,181,14,93,168,116,237,58,187,200,8,34,228,55,143,222,249,231,44,66,58,102,9,83,97,218,202,216,36,61,26,4,63,194,23,234,48,109,124,61,202,184,119,190,95,3,80,44,130,72,51,252,67,1,239,139,113,39,17,196,158,189,73,29,116,36,239,255,209,33,186,248,82,68,64,75,222,209,254,38,189,246,239,89,98,163,54,28,239,62,209,102,29,137,125,102,84,198,13,202,61,100,140,232,47,169,29,199,55,243,90,167,152,251,82,17,139,178,15,217,238,31,132,167,170,190,245,5,37,137,64,220,59,201,222,65,71,46,32,99,79,49,30,91,111,122,23,216,47,47,47,206,192,101,83,247,30,92,210,149,249,21,94,15,147,203,126,214,242,18,208,204,221,176,30,190,125,217,36,201,122,63,31,201,208,58,158,185,21,3,0,0,0,0,0,0,0,68,164,186,98,80,25,157,233,174,224,244,85,199,108,94,176,46,246,211,194,101,96,10,76,57,170,109,217,99,248,9,150,177,153,202,1,146,210,189,114,191,66,10,41,142,219,74,20,224,214,8,13,187,60,223,160,21,41,211,120,231,117,251,155,90,161,233,24,193,237,86,168,18,249,226,49,138,255,124,110,88,153,16,244,221,33,22,174,132,40,203,196,120,130,66,157]
+
+
+Convert proof → vector<u8>
+vector[91,80,98,240,156,156,195,202,1,184,52,18,217,47,34,164,211,210,58,24,78,187,77,168,29,47,183,248,109,76,139,152,74,122,127,240,97,217,152,103,99,35,204,40,104,92,223,231,214,140,20,43,219,128,68,24,255,83,179,99,201,194,60,23,29,230,153,94,23,184,246,232,191,1,125,62,239,69,247,130,133,40,203,48,135,10,108,250,6,168,229,20,126,47,156,133,82,191,247,91,59,206,216,186,252,224,211,10,46,204,164,199,217,237,1,56,232,166,140,182,209,147,173,39,181,71,147,28]
+
+Convert public inputs → vector<u8>
+vector[0,179,63,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,205,47,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+
+
+
+sui client ptb \
+  --move-call "0x12408d1bcffaafe29ced6058d6ea233cc79ec2d03eb6531189dba78c803c8e3d::pass::submit_identity_proof" \
+    "@0x242267ae70d7d51d342064c779ddb9ca13e19da0999f43ad674c6fa93ab210a0" \
+    "@0x7e6ae9cd2a3b714257dc4a8d3860875a223dcf60c50306a307d30b8c78302c8a" \
+    "@0x42042385f9ce9250a1293d281dc914f120652071b8aeeca79ad16eea1475a213" \
+    "@0x60d8a289cc04bda870a4a53bd3d8eae93aa6011278f237dfc360e63011c45dcb" \
+    0 \
+    vector[205,47,13] \
+    vector[91,80,98,240,156,156,195,202,1,184,52,18,217,47,34,164,211,210,58,24,78,187,77,168,29,47,183,248,109,76,139,152,74,122,127,240,97,217,152,103,99,35,204,40,104,92,223,231,214,140,20,43,219,128,68,24,255,83,179,99,201,194,60,23,29,230,153,94,23,184,246,232,191,1,125,62,239,69,247,130,133,40,203,48,135,10,108,250,6,168,229,20,126,47,156,133,82,191,247,91,59,206,216,186,252,224,211,10,46,204,164,199,217,237,1,56,232,166,140,182,209,147,173,39,181,71,147,28] \
+    vector[0,179,63,113,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,205,47,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] \
+  --gas-budget 100000000
+
+
+
+
+Created Objects:                                                                                  │
+│  ┌──                                                                                              │
+│  │ ID: 0x12408d1bcffaafe29ced6058d6ea233cc79ec2d03eb6531189dba78c803c8e3d                         │
+│  │ Owner: Immutable                                                                               │
+│  │ Version: 1                                                                                     │
+│  │ Digest: CCan7VQQMjEMDbo4X5XRzPWUe94UxXmHmfa2oUpgoxEW                                           │
+│  └──                                                                                              │
+│  ┌──                                                                                              │
+│  │ ID: 0x242267ae70d7d51d342064c779ddb9ca13e19da0999f43ad674c6fa93ab210a0                         │
+│  │ Owner: Shared( 349181564 )                                                                     │
+│  │ Version: 349181564                                                                             │
+│  │ Digest: 6bUiT5395dgWMNETSUx8yvC1LctTyCDdhGPHYH6aHrgV                                           │
+│  └──                                                                                              │
+│  ┌──                                                                                              │
+│  │ ID: 0x42042385f9ce9250a1293d281dc914f120652071b8aeeca79ad16eea1475a213                         │
+│  │ Owner: Shared( 349181564 )                                                                     │
+│  │ Version: 349181564                                                                             │
+│  │ Digest: pFX6vRX5PEjs9ZjaeypZEENPbha6ZbVQ79p9CUHr5PF                                            │
+│  └──                                                                                              │
+│  ┌──                                                                                              │
+│  │ ID: 0x60d8a289cc04bda870a4a53bd3d8eae93aa6011278f237dfc360e63011c45dcb                         │
+│  │ Owner: Shared( 349181564 )                                                                     │
+│  │ Version: 349181564                                                                             │
+│  │ Digest: 9LaXAj1V5P3hcp2h4NSSLTtbrVyHiqbYYrgid5tYY7N3                                           │
+│  └──                                                                                              │
+│  ┌──                                                                                              │
+│  │ ID: 0x7c9812a52b6ad8f6406c1b765f8bcc7172377a5880a20d0d88f2d7f6b54a8569                         │
+│  │ Owner: Account Address ( 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a )  │
+│  │ Version: 349181564                                                                             │
+│  │ Digest: DotfeBdTy67Bk39H3biU8679qF8Yb82mCZRyfnHVH2WA                                           │
+│  └──                                                                                              │
+│  ┌──                                                                                              │
+│  │ ID: 0x7e6ae9cd2a3b714257dc4a8d3860875a223dcf60c50306a307d30b8c78302c8a                         │
+│  │ Owner: Shared( 349181564 )                                                                     │
+│  │ Version: 349181564                                                                             │
+│  │ Digest: HQZwEiQbuQjp1KRykoZgsmKUVywNcPUkgZe3qEe4KqWK                                           │
+│  └──                                                                                              │
+│  ┌──                                                                                              │
+│  │ ID: 0xdef704a607b485899635b2e42d97469650ff5929facf24fa6da9e24228acafea                         │
+│  │ Owner: Account Address ( 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a )  │
+│  │ Version: 349181564                                                                             │
+│  │ Digest: 3ogF3t2Bfg5vxU6QJQvmCQkUmXv27fvET2N3izaB8Xso                                           │
+│  └──                                                                                              │
+│ Mutated Objects:                                                                                  │
+│  ┌──                                                                                              │
+│  │ ID: 0xb953d3d6d8b0f49acd9626492dcac444879925001eefb8f920690231b55bf388                         │
+│  │ Owner: Account Address ( 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a )  │
+│  │ Version: 349181564                                                                             │
+│  │ Digest: DMoaQWToH7d6hdJSPq5h9ebRH1zgruJcoAnWCbvrkEbZ                                           │
+│  └──                                                                                              │
+│ Gas Object:                                                                                       │
+│  ┌──                                                                                              │
+│  │ ID: 0xb953d3d6d8b0f49acd9626492dcac444879925001eefb8f920690231b55bf388                         │
+│  │ Owner: Account Address ( 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a )  │
+│  │ Version: 349181564                                                                             │
+│  │ Digest: DMoaQWToH7d6hdJSPq5h9ebRH1zgruJcoAnWCbvrkEbZ                                           │
+│  └──                                                                                              │
+│ Gas Cost Summary:                                                                                 │
+│    Storage Cost: 54317200 MIST                                                                    │
+│    Computation Cost: 1000000 MIST                                                                 │
+│    Storage Rebate: 978120 MIST                                                                    │
+│    Non-refundable Storage Fee: 9880 MIST                                                          │
+│                                                                                                   │
+│ Transaction Dependencies:                                                                         │
+│    7VCHQLVQ8HUN3456fJ8g32CQoqXoK7uH5oDtJ8s9jg6u                                                   │
+│    A4jGof4yF4PwXTRX7hupGVE6MKBhown5pTC2wcwzrhKW                                                   │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Object Changes                                                                                                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Created Objects:                                                                                               │
+│  ┌──                                                                                                           │
+│  │ ObjectID: 0x242267ae70d7d51d342064c779ddb9ca13e19da0999f43ad674c6fa93ab210a0                                │
+│  │ Sender: 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a                                  │
+│  │ Owner: Shared( 349181564 )                                                                                  │
+│  │ ObjectType: 0x12408d1bcffaafe29ced6058d6ea233cc79ec2d03eb6531189dba78c803c8e3d::policy::PolicyRegistry      │
+│  │ Version: 349181564                                                                                          │
+│  │ Digest: 6bUiT5395dgWMNETSUx8yvC1LctTyCDdhGPHYH6aHrgV                                                        │
+│  └──                                                                                                           │
+│  ┌──                                                                                                           │
+│  │ ObjectID: 0x42042385f9ce9250a1293d281dc914f120652071b8aeeca79ad16eea1475a213                                │
+│  │ Sender: 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a                                  │
+│  │ Owner: Shared( 349181564 )                                                                                  │
+│  │ ObjectType: 0x12408d1bcffaafe29ced6058d6ea233cc79ec2d03eb6531189dba78c803c8e3d::verifier::VerifierRegistry  │
+│  │ Version: 349181564                                                                                          │
+│  │ Digest: pFX6vRX5PEjs9ZjaeypZEENPbha6ZbVQ79p9CUHr5PF                                                         │
+│  └──                                                                                                           │
+│  ┌──                                                                                                           │
+│  │ ObjectID: 0x60d8a289cc04bda870a4a53bd3d8eae93aa6011278f237dfc360e63011c45dcb                                │
+│  │ Sender: 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a                                  │
+│  │ Owner: Shared( 349181564 )                                                                                  │
+│  │ ObjectType: 0x12408d1bcffaafe29ced6058d6ea233cc79ec2d03eb6531189dba78c803c8e3d::pass::NullifierBook         │
+│  │ Version: 349181564                                                                                          │
+│  │ Digest: 9LaXAj1V5P3hcp2h4NSSLTtbrVyHiqbYYrgid5tYY7N3                                                        │
+│  └──                                                                                                           │
+│  ┌──                                                                                                           │
+│  │ ObjectID: 0x7c9812a52b6ad8f6406c1b765f8bcc7172377a5880a20d0d88f2d7f6b54a8569                                │
+│  │ Sender: 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a                                  │
+│  │ Owner: Account Address ( 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a )               │
+│  │ ObjectType: 0x2::package::UpgradeCap                                                                        │
+│  │ Version: 349181564                                                                                          │
+│  │ Digest: DotfeBdTy67Bk39H3biU8679qF8Yb82mCZRyfnHVH2WA                                                        │
+│  └──                                                                                                           │
+│  ┌──                                                                                                           │
+│  │ ObjectID: 0x7e6ae9cd2a3b714257dc4a8d3860875a223dcf60c50306a307d30b8c78302c8a                                │
+│  │ Sender: 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a                                  │
+│  │ Owner: Shared( 349181564 )                                                                                  │
+│  │ ObjectType: 0x12408d1bcffaafe29ced6058d6ea233cc79ec2d03eb6531189dba78c803c8e3d::registry::IssuerRegistry    │
+│  │ Version: 349181564                                                                                          │
+│  │ Digest: HQZwEiQbuQjp1KRykoZgsmKUVywNcPUkgZe3qEe4KqWK                                                        │
+│  └──                                                                                                           │
+│  ┌──                                                                                                           │
+│  │ ObjectID: 0xdef704a607b485899635b2e42d97469650ff5929facf24fa6da9e24228acafea                                │
+│  │ Sender: 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a                                  │
+│  │ Owner: Account Address ( 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a )               │
+│  │ ObjectType: 0x12408d1bcffaafe29ced6058d6ea233cc79ec2d03eb6531189dba78c803c8e3d::registry::AdminCap          │
+│  │ Version: 349181564                                                                                          │
+│  │ Digest: 3ogF3t2Bfg5vxU6QJQvmCQkUmXv27fvET2N3izaB8Xso                                                        │
+│  └──                                                                                                           │
+│ Mutated Objects:                                                                                               │
+│  ┌──                                                                                                           │
+│  │ ObjectID: 0xb953d3d6d8b0f49acd9626492dcac444879925001eefb8f920690231b55bf388                                │
+│  │ Sender: 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a                                  │
+│  │ Owner: Account Address ( 0x730f53cef8cad7bf8db3e677909a71ee305ee5951ca9ad4b6e90de730cfba07a )               │
+│  │ ObjectType: 0x2::coin::Coin<0x2::sui::SUI>                                                                  │
+│  │ Version: 349181564                                                                                          │
+│  │ Digest: DMoaQWToH7d6hdJSPq5h9ebRH1zgruJcoAnWCbvrkEbZ                                                        │
