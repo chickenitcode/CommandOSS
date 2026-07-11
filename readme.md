@@ -4,6 +4,51 @@ Monorepo triển khai **lớp nhận dạng bằng chứng Groth16 (Circom → a
 
 ---
 
+## Mô tả dự án
+
+### Thực trạng tiếp cận
+
+Hiện nay, khi tham gia vào các phân khúc khác nhau của hệ sinh thái Blockchain như: các nền tảng gọi vốn, ứng dụng tài chính phi tập trung, tổ chức tự trị phi tập trung (DAO) hay danh sách ưu tiên sở hữu vật phẩm số (NFT Whitelist), người dùng đều bắt buộc phải thực hiện quy trình xác thực danh tính. Việc liên tục phải cung cấp và chia sẻ các thông tin cá nhân nhạy cảm cho từng nền tảng riêng biệt đã tạo ra những rào cản đáng kể.
+
+### Thực trạng và rủi ro
+
+Quy trình xác thực truyền thống này đang bộc lộ nhiều hạn chế nghiêm trọng về cả bảo mật lẫn trải nghiệm:
+
+**Đối với người dùng cuối:**
+
+- **Rủi ro bảo mật thông tin:** Người dùng đối mặt với nguy cơ rò rỉ dữ liệu cá nhân khi không có công cụ kiểm chứng khả năng bảo mật thực tế của các hệ thống lưu trữ tập trung.
+- **Trải nghiệm người dùng rời rạc:** Việc phải lặp lại quy trình xác thực cùng một thông tin cho nhiều nền tảng khác nhau gây ra sự phiền toái, làm đứt gãy trải nghiệm và giảm tỷ lệ chuyển đổi.
+
+**Đối với các hệ thống và ứng dụng:**
+
+- **Gánh nặng tuân thủ:** Các dApp phải tự thiết lập quy trình xử lý và tuân thủ các quy định pháp lý khắt khe về xác thực danh tính, gây tốn kém nguồn lực vận hành.
+- **Chi phí vận hành và lưu trữ:** Khi quy mô người dùng mở rộng, chi phí cho việc lưu trữ, bảo vệ và quản lý cơ sở dữ liệu danh tính trở thành một bài toán lớn cho đội ngũ phát triển.
+
+### Giải pháp
+
+Chúng tôi đề xuất xây dựng một lớp danh tính sử dụng công nghệ **Zero-Knowledge Proofs (ZKP)**. Tại đây, người dùng chỉ cần thực hiện xác minh danh tính một lần duy nhất với đơn vị cấp phát (Issuer) để nhận chứng chỉ số (Credential).
+
+Sau đó, người dùng có thể chứng minh các thuộc tính cá nhân (ví dụ: *"đã KYC"*, *"trên 18 tuổi"*, *"thuộc danh sách Whitelist"*) mà không cần tiết lộ bất kỳ dữ liệu nhạy cảm nào. Điều này đảm bảo quyền riêng tư tuyệt đối nhưng vẫn đáp ứng đầy đủ yêu cầu xác thực.
+
+Một câu hỏi tất yếu được đặt ra: *Nếu chỉ là xác thực, tại sao không sử dụng hệ thống Backend tập trung?*
+
+Câu trả lời nằm ở **tính phi tập trung (Decentralization)** và **lòng tin (Trustless)**. Việc phụ thuộc vào một Backend tập trung duy nhất sẽ tạo ra rủi ro *"điểm yếu trung tâm"* (Single Point of Failure). Nếu hệ thống đó bị tấn công hoặc thao túng, toàn bộ dữ liệu và quyền xác thực sẽ bị thỏa hiệp. Blockchain đóng vai trò là một **sổ cái niềm tin chung**, nơi các bên không cần tin tưởng lẫn nhau nhưng vẫn có thể tin tưởng vào tính xác thực của dữ liệu đã được ghi nhận. Bên cạnh đó, lý do cốt lõi còn nằm ở bài toán về đối tượng khách hàng mà ZeroTrace hướng đến sẽ được trình bày trong các mục sau.
+
+---
+
+## Tech stack
+
+| Lớp | Công nghệ |
+|-----|-----------|
+| **Blockchain** | [Sui](https://sui.io/), Move (`zk_identity_contract`) |
+| **ZK Circuit** | Circom, circomlib, Groth16 (BN254) |
+| **Proof bridge** | Rust 1.88, arkworks (`ark-groth16`, `ark-circom`, `ark-bn254`) — `sui_circom_bridge` / `zk` |
+| **Frontend** | Next.js 16, React 19, TypeScript, Tailwind CSS 4 |
+| **Wallet / Sui SDK** | `@mysten/dapp-kit`, `@mysten/sui`, TanStack Query |
+| **Tooling** | Node.js 20+, Sui CLI, Circom, Cargo / rustup |
+
+---
+
 ## Tổng quan luồng
 
 1. **Circuit** (`zk/circuits/identity.circom`) được biên dịch bằng Circom → R1CS + WASM.
